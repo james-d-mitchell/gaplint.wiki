@@ -1,6 +1,6 @@
 This page contains some information about how to use `gaplint` in Vim using [Syntastic](https://github.com/vim-syntastic/syntastic).
 
-1. Install `gaplint` from the source or using `pip install gaplint` (this requires gaplint version 1.0.2 or higher).
+1. Install `gaplint` from the source or using `pip install gaplint` (this requires `gaplint` version 1.0.2 or higher).
 
 2. Set up [Syntastic](https://github.com/vim-syntastic/syntastic) by following their
 [installation instructions](https://github.com/vim-syntastic/syntastic#installation).
