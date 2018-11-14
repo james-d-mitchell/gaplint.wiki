@@ -15,7 +15,7 @@ let g:syntastic_gap_gaplint_exec = 'gaplint'
 let g:syntastic_gap_checkers = ['gaplint']
 ~~~~
 
-6. Add the directory ftdetect to your `.vim` directory (if it doesn't already exist) `mkdir ~/vim/ftdetect`
+6. Add the directory `ftdetect` to your `.vim` directory (if it doesn't already exist) `mkdir ~/vim/ftdetect`
 
 7. Download the file [gap.vim](https://gist.github.com/MTWhyte/ceae1e5c5bfc575510e57043e948126f) and put it inside the directory `~/vim/ftdetect`
 
