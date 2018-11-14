@@ -15,4 +15,14 @@ let g:syntastic_gap_gaplint_exec = 'gaplint'
 let g:syntastic_gap_checkers = ['gaplint']
 ~~~~
 
-6. Restart Vim and `gaplint` should be working. 
+6. Add the directory ftdetect to your .vim directory `mkdir ~/vim/ftdetect`
+
+7. In the directory ftdetect, create the file `gap.vim`
+
+8. To this file, add the line
+~~~~
+au BufRead,BufNewFile *.g.txt,*.g,*.gi,*.gd,*.tst set filetype=gap
+~~~~
+
+9. Restart Vim and `gaplint` should be working. 
+
