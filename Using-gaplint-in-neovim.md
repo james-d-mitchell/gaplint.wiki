@@ -9,7 +9,7 @@ This page contains some information about how to use `gaplint` in Vim using [Syn
 
 4. Download the file [gaplint.vim](https://gist.github.com/james-d-mitchell/22e3f9e9307d40069b98680b0ddbe046) and put it inside the folder `~/.config/nvim/ale_linters/gap`
 
-5. Add the directory `ftdetect` to your `.vim` directory (if it doesn't already exist) `mkdir ~/.config/nvim/ftdetect`
+5. Add the directory `ftdetect` to your `~/.config/nvim` directory (if it doesn't already exist) `mkdir ~/.config/nvim/ftdetect`
 
 6. Download the file [gap.vim](https://gist.github.com/MTWhyte/ceae1e5c5bfc575510e57043e948126f) and put it inside the directory `~/.config/nvim/ftdetect`
 
