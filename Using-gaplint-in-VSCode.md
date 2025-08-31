@@ -15,7 +15,7 @@ $ gaplint --version
 gaplint version x.x.x
 ```
 
-## 2. Installing the `gaplint` extension in VSCode
+## 2. Install the `gaplint` extension in VSCode
 
 To allow `gaplint` to interact with VSCode, it is necessary to install the [gaplint linter VSCode extension](https://marketplace.visualstudio.com/items?itemName=reiniscirpons.gaplint). This can be done by opening the control panel (usually done by pressing <kbd>Ctrl</kbd>+<kbd>P</kbd>) and pasting the following:
 ```
@@ -24,7 +24,7 @@ ext install reiniscirpons.gaplint
 
 This should install the `gaplint` extension, in addition to [the gap extension](https://marketplace.visualstudio.com/items?itemName=gap.gap) for syntax highlighting, and the [GAP.tst extension](https://marketplace.visualstudio.com/items?itemName=reiniscirpons.gaptst) for syntax highlighting in test files.
 
-## 3. Telling the extension where to find `gaplint`
+## 3. Tell the extension where to find `gaplint`
 
 After step 2., it is possible that your extension will work with no further intervention required. However, it is sometimes necessary to tell the extension where `gaplint` has been installed, if it is in a non-standard location. To find out where you have `gaplint` installed, use `which gaplint`:
 
